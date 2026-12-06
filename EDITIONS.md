@@ -1,6 +1,6 @@
 # Past editions
 
-The latest edition is 2025, University of Milan ([`2025-UniMi`](../../tree/2025-UniMi); slides only, the same deck as 2023 and 2024). The working tree of this repository (`main`) holds the most recent edition that includes the hands-on notebooks (2025, UniPd). The history is linear, with one commit per edition (in chronological order), each marked by a tag:
+The latest edition was presented at the University of Milan in 2026 ([`2026-UniMi`](../../tree/2026-UniMi)). The most recent hands-on notebooks are from the [2025 University of Padova edition](../../tree/2025-UniPd).
 
 | Tag | Site | Former repository |
 |---|---|---|
@@ -20,5 +20,6 @@ The latest edition is 2025, University of Milan ([`2025-UniMi`](../../tree/2025-
 | [`2024-UniMi`](../../tree/2024-UniMi) | University of Milan  | `2024-Markov-Tutorial-UniMi` |
 | [`2025-UniPd`](../../tree/2025-UniPd) | University of Padova  | `2025-Markov-Tutorial-UniPd` |
 | [`2025-UniMi`](../../tree/2025-UniMi) | University of Milan  | `2025-Markov-Tutorial-UniMi` |
+| [`2026-UniMi`](../../tree/2026-UniMi) | University of Milan | — |
 
-To get an edition: `git checkout 2023-BCN`. Each tag is the final state of the original per-edition repository, which has since been merged here and deleted; the original fine-grained commits were squashed into one commit per edition. `2024-UniMi` and `2025-UniMi` record editions taught with the unchanged 2023 UniMi deck.
+To get an edition, run `git checkout 2023-BCN` with the desired tag. Editions through 2025 were imported from their former repositories as one commit per edition. `2024-UniMi` and `2025-UniMi` record editions taught with the unchanged 2023 UniMi deck.
